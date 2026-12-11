@@ -1,0 +1,17 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8A8A////APD/DwBvZvYA8A8A8P//9vD/AADw9v/2//8AAPD29vbw////8Pb/9vAA/wDw9vb28AAAAPD2//bw/wD/8P//9v////8Ab2b28P8AAAD///8A8P8AAAAAAAAA//8AAAAAAAAA/w==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "SMT"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAACwDQAAALHhABsNAACwG+uwsQAAABu70d2ICADwu7FPjY1oZvaxKytt2GjW9hvdQm2IaAAA7t3bbYhoAADuvU9tiGhm9u7dTY0iYm327t7dLSIIAPDg7u6AiAAAAADu7gCIDQAAAAAAAIANAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Dax"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
